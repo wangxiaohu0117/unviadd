@@ -36,5 +36,6 @@ python scripts/submit_unvi.py --data-json school.json
 ## 约定
 
 - 两段简介必须为原创，角度不同，正文中不要写来源或翻译说明。
+- `introduce` 和 `brief` 都必须以学校中文名（`cn_name`）开头，开头不能换成“该校”“学院”等称呼。
 - 提交前先统计字数（含标点），target 分别为 70 和 270。
 - 脚本只提交一次，返回 JSON 中 `status=1` 才算成功；记录 `id` 与实际 `short_name`。
